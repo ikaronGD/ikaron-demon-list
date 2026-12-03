@@ -1,18 +1,23 @@
 {
-    "id": 57436521,
-    "name": "SampleLevel1",
-    "author": "LevelUploader",
-    "creators": ["Creator1", "Creator2", "Creator3"],
-    "verifier": "Verifier",
-    "verification": "https://www.youtube.com/watch?v=ISTl28wKSXc",
-    "percentToQualify": 56,
+    "id": 149992717,
+    "name": "GRIEF",
+    "author": "icedcave",
+    "creators": [],
+    "verifier": "Doggie",
+    "verification": "https://youtu.be/gB8slBPlOjc?si=ObimFTwXRK1apDGo",
+    "percentToQualify": 65,
     "password": "Not Copyable",
     "records": [
         {
-            "user": "Sample_Victor_1",
-            "link": "https://www.youtube.com/watch?v=MgJeijBGKHU",
+            "user": "Zoink",
+            "link": "",
             "percent": 100,
-            "hz": 360
-        }
+            "hz": 720
+        },
+        {
+            "user": "Wpopoff",
+            "link": "https://youtu.be/5SV7VnDdUTk?si=YxOzwr_aN3HtXU1C",
+            "percent": 100,
+            "hz": 0
     ]
 }
