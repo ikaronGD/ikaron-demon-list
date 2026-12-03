@@ -1,0 +1,18 @@
+{
+    "id": 127323087,
+    "name": "Society",
+    "author": "Neomarbilan",
+    "creators": [],
+    "verifier": "Wpopoff",
+    "verification": "https://youtu.be/3CoEaH1CM7o?si=iTp4kA9E49OkZLYf",
+    "percentToQualify": "73",
+    "password": "Free To Copy",
+    "records": [
+            {
+            "user": "zoink",
+            "link": "https://youtu.be/tb1LhBLrJks?si=0NV-NGtNUKjC3M0S",
+            "percent": 100,
+            "Hz" : 720
+            }      
+    ]
+}
